@@ -1,0 +1,109 @@
+# .gitignore for a multi-language workspace
+# C# / .NET
+*.dll
+*.exe
+*.pdb
+*.cache
+*.log
+*.vspscc
+*.vssscc
+*.user
+*.suo
+*.sln.docstates
+*.dbmdl
+*.bak
+*.swp
+*.sln.ide
+*.sln.iml
+*.sln
+*.csproj.user
+*.pidb
+*.svclog
+*.scc
+*.psess
+*.vsp
+*.vsix
+*.nupkg
+*.nuget
+*.snk
+*.orig
+*.tmp
+*.ide
+*.sdf
+*.opensdf
+*.v12.suo
+*.v11.suo
+*.vssscc
+*.vspscc
+*.dbmdl
+*.dbproj.schemaview
+*.pfx
+*.publish.xml
+*.docstates
+*.suo
+*.user
+*.vs
+*.vscode/
+*.DS_Store
+bin/
+obj/
+TestResults/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.env
+*.venv
+.env/
+venv/
+ENV/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.iml
+*.ipr
+*.iws
+out/
+
+# Go
+*.exe
+*.test
+*.out
+
+# General
+*.log
+*.tmp
+*.swp
+*.bak
+*.lock
+*.idea/
+*.vscode/
+*.DS_Store
+Thumbs.db
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Others
+*.orig
+*.rej
+
+# VS Code
+.vscode/
